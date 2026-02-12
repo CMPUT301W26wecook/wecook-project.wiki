@@ -6,3 +6,4 @@ Feb 5th:
 * Liam:1. nothing yet 2. do 8 user story  3. nothing yet.
 * Jiawang:1. nothing yet 2. Analyze 8/48 user stories 3. nothing yet.
 * Will: 1. nothing yet; 2. Analyze 8/48 user stories; 3. nothing yet.
+* tianxu3 : 1. nothing yet; 2. Analyze 8/48 user stories; 3. nothing yet;

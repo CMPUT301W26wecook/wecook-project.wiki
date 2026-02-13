@@ -13,4 +13,4 @@ Feb 12:
 
 * Will: 1. Analyzed the User stories #1-#8 2. Considering converting these 8 stories into fully functional sections 3. a quiz; an assignment deadline; and a midterm this week.
 
-*Liam 1.Analyzing the suer stories #41-#48 2. organize other user stories  3. having 4 midterms
+* Liam: 1.Analyzing the suer stories #41-#48 2. organize other user stories  3. having 4 midterms

@@ -7,3 +7,6 @@ Feb 5th:
 * Jiawang:1. nothing yet 2. Analyze 8/48 user stories 3. nothing yet.
 * Will: 1. nothing yet; 2. Analyze 8/48 user stories; 3. nothing yet.
 * tianxu3 : 1. nothing yet; 2. Analyze 8/48 user stories; 3. nothing yet;
+
+Feb 12:
+* huihao:1.briefly analyzing the User stories #9-#16 2.Fully analyzing User stories #9-#16 and convert stories into part 2 deliverable format 3.had three midterms this week.

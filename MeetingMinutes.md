@@ -14,3 +14,5 @@ Feb 12:
 * Will: 1. Analyzed the User stories #1-#8 2. Considering converting these 8 stories into fully functional sections 3. a quiz; an assignment deadline; and a midterm this week.
 
 * Liam: 1.Analyzing the suer stories #41-#48 2. organize other user stories  3. having 4 midterms
+
+* Jiawang: 1. Analyzing the User stories #17-#24 2. Translate analyzed User stores into GitHub issues, and try to design the UI based on issues. 3. Doing assignments and reviewing quzzies.

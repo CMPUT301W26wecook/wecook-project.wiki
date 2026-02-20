@@ -16,3 +16,5 @@ Feb 12:
 * Liam: 1.Analyzing the suer stories #41-#48 2. organize other user stories  3. having 4 midterms
 
 * Jiawang: 1. Analyzing the User stories #17-#24 2. Translate analyzed User stores into GitHub issues, and try to design the UI based on issues. 3. Doing assignments and reviewing quzzies.
+
+* yuyang31: 1. Analyzing the user stories #25-32 2. Throw issues based on these stories. 3. Review contents of all my courses and do assignments.

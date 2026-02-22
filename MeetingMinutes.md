@@ -18,3 +18,5 @@ Feb 12:
 * Jiawang: 1. Analyzing the User stories #17-#24 2. Translate analyzed User stores into GitHub issues, and try to design the UI based on issues. 3. Doing assignments and reviewing quzzies.
 
 * yuyang31: 1. Analyzing the user stories #25-32 2. Throw issues based on these stories. 3. Review contents of all my courses and do assignments.
+
+* tianxu3: 1.Analyzing the user stories #33-40 2. 2. Convert User stories #33-40 into detailed deliverable format and create GitHub issues. 3.a quiz; an assignment ddl;

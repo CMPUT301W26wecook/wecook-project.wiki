@@ -1,1 +1,13 @@
-TODO: upload CRC cards images.
+<img width="1600" height="1211" alt="Database" src="https://github.com/user-attachments/assets/b92b221d-b6a5-42c0-8afa-7f886b818d9f" />
+<img width="1632" height="1211" alt="User" src="https://github.com/user-attachments/assets/c335ff5b-54b3-40ce-a47c-c6cd5ce3db75" />
+<img width="1712" height="1276" alt="Entrant" src="https://github.com/user-attachments/assets/76af718d-a540-4071-9524-294abd4fcbc2" />
+<img width="1632" height="1516" alt="Organizer" src="https://github.com/user-attachments/assets/7304e41d-042b-4b5f-972a-059682e6cb0b" />
+<img width="1712" height="1241" alt="Admin" src="https://github.com/user-attachments/assets/f1802e6e-8ce2-4c79-aa05-8916b8df30ab" />
+<img width="1600" height="1440" alt="Event" src="https://github.com/user-attachments/assets/c9802670-cd01-43c2-9a36-3546d6eb860f" />
+<img width="1600" height="1250" alt="WaitingList" src="https://github.com/user-attachments/assets/6fe0cc6a-fd99-49f4-b8ea-2a06800d79c7" />
+<img width="1600" height="1850" alt="WaitingListManager" src="https://github.com/user-attachments/assets/239e75df-c2b7-4e7b-bdb4-7812e60fdc25" />
+<img width="1600" height="1130" alt="LotteryManager" src="https://github.com/user-attachments/assets/32cb986f-defe-452a-937e-10de91811a48" />
+<img width="1632" height="1250" alt="NotificationManager" src="https://github.com/user-attachments/assets/b83d2f3c-1958-43ae-a07f-6c1c334c3f60" />
+<img width="1696" height="1216" alt="GeolocationValidator" src="https://github.com/user-attachments/assets/9bef4969-495b-4a3d-9198-c800233ecec3" />
+<img width="1600" height="1264" alt="QRCodeManager" src="https://github.com/user-attachments/assets/96e407ad-b9d6-494e-af2a-657083317090" />
+<img width="1632" height="1264" alt="PosterManager" src="https://github.com/user-attachments/assets/4ee117c7-7f52-4bd8-a9f5-8a6410ef2c62" />

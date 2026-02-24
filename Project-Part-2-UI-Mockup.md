@@ -1,3 +1,5 @@
+link to the file:https://www.figma.com/design/OK9ePrlm4bSFOsydVwatCr/Project-Part-2-UI-Mockup?node-id=0-1&t=IsZpR8ffCafH1sBr-1
+
 Full diagram:
 <img width="2091" height="1764" alt="Entire diagram" src="https://github.com/user-attachments/assets/6046459f-1bd1-4d1a-8280-5e747ad9a903" />
 Organizer/User Login:

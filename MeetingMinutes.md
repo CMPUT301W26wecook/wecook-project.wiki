@@ -25,3 +25,5 @@ Feb 26:
 * Will: 1. Analyzed the User stories #1-#8 by opening issues with detailed acceptance criteria and tags 2. Designed log-in UI for organizers 3. Finished a midterm of a CS course 
 
 * tianxu3: 1.Analyzed the User stories #33-38  2.Designed CRC cards for 4 classes  3.2 assignments ddl 
+
+* jiawang3: 1.Analyzed the User stores #17-24 2.Finished and uploaded CRC cards. 3. Assignments and quzzies

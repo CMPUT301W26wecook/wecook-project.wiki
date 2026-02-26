@@ -27,3 +27,5 @@ Feb 26:
 * tianxu3: 1.Analyzed the User stories #33-38  2.Designed CRC cards for 4 classes  3.2 assignments ddl 
 
 * jiawang3: 1.Analyzed the User stores #17-24 2.Finished and uploaded CRC cards. 3. Assignments and quzzies
+
+* Liam : 1. Analyzed the User stories #41-#48 2. Designed User interface UI 3. Finished some midterms for CS course

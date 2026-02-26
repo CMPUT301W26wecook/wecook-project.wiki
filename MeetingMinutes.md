@@ -20,3 +20,6 @@ Feb 12:
 * yuyang31: 1. Analyzing the user stories #25-32 2. Throw issues based on these stories. 3. Review contents of all my courses and do assignments.
 
 * tianxu3: 1.Analyzing the user stories #33-40 2. 2. Convert User stories #33-40 into detailed deliverable format and create GitHub issues. 3.a quiz; an assignment ddl;
+
+Feb 26:
+* Will: 1. Analyzed the User stories #1-#8 by opening issues with detailed acceptance criteria and tags 2. Designed log-in UI for organizers 3. Finished a midterm of a CS course 

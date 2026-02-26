@@ -29,3 +29,5 @@ Feb 26:
 * jiawang3: 1.Analyzed the User stores #17-24 2.Finished and uploaded CRC cards. 3. Assignments and quzzies
 
 * Liam : 1. Analyzed the User stories #41-#48 2. Designed User interface UI 3. Finished some midterms for CS course
+
+* huihao:1.Design UI interface(organizer part) 2.analyze project part 3  3.Assignment from other courses 

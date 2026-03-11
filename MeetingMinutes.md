@@ -31,3 +31,5 @@ Feb 26:
 * Liam : 1. Analyzed the User stories #41-#48 2. Designed User interface UI 3. Finished some midterms for CS course
 
 * huihao:1.Design UI interface(organizer part) 2.analyze project part 3  3.Assignment from other courses 
+
+* yuyang31: 1. Analyzed the rest User stories 2. Disigned User Interface UI 3. nothing

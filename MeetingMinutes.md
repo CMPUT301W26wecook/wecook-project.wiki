@@ -43,6 +43,7 @@ March 5th:
            2.Design the lottery methodology for organizer + the applicant replacement mechanism + the image delete
            3.Waiting for the pull request for AdministratorActivity part for image deletion
 
-* jiawang3: 1. Divide part 3 tasks and finish the allocated tasks
-            2. Design the Administrator Management Feature and the UI navigation logic for Admin
-            3. Need completed User and Event classes for querying elements in the database
+* jiawang3: 
+1. Divide part 3 tasks and finish the allocated tasks
+2. Design the Administrator Management Feature and the UI navigation logic for Admin
+3. Need completed User and Event classes for querying elements in the database

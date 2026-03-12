@@ -33,3 +33,8 @@ Feb 26:
 * huihao:1.Design UI interface(organizer part) 2.analyze project part 3  3.Assignment from other courses 
 
 * yuyang31: 1. Analyzed the rest User stories 2. Disigned User Interface UI 3. nothing
+
+March 5:
+* huihao: 1.divide part 3 tasks and finish the allocated tasks 
+          2.provide skeleton base code for user classes 
+          3.waiting for a concrete planning of project part 3

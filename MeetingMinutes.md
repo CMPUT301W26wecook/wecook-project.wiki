@@ -8,7 +8,7 @@ Feb 5th:
 * Will: 1. nothing yet; 2. Analyze 8/48 user stories; 3. nothing yet.
 * tianxu3 : 1. nothing yet; 2. Analyze 8/48 user stories; 3. nothing yet;
 
-Feb 12:
+Feb 12th:
 * huihao:1.briefly analyzing the User stories #9-#16 2.Fully analyzing User stories #9-#16 and convert stories into part 2 deliverable format 3.had three midterms this week.
 
 * Will: 1. Analyzed the User stories #1-#8 2. Considering converting these 8 stories into fully functional sections 3. a quiz; an assignment deadline; and a midterm this week.
@@ -21,7 +21,7 @@ Feb 12:
 
 * tianxu3: 1.Analyzing the user stories #33-40 2. 2. Convert User stories #33-40 into detailed deliverable format and create GitHub issues. 3.a quiz; an assignment ddl;
 
-Feb 26:
+Feb 26th:
 * Will: 1. Analyzed the User stories #1-#8 by opening issues with detailed acceptance criteria and tags 2. Designed log-in UI for organizers 3. Finished a midterm of a CS course 
 
 * tianxu3: 1.Analyzed the User stories #33-38  2.Designed CRC cards for 4 classes  3.2 assignments ddl 
@@ -34,7 +34,11 @@ Feb 26:
 
 * yuyang31: 1. Analyzed the rest User stories 2. Disigned User Interface UI 3. nothing
 
-March 5:
+March 5th:
 * huihao: 1.divide part 3 tasks and finish the allocated tasks 
           2.provide skeleton base code for user classes 
           3.waiting for a concrete planning of project part 3
+
+* tianxu3: 1.divide part 3 tasks and complete the allocated tasks
+           2.Design the lottery methodology for organizer + the applicant replacement mechanism + the image delete
+           3.Waiting for the pull request for AdministratorActivity part for image deletion

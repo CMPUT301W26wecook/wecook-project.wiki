@@ -1,4 +1,4 @@
-Welcome to the wecook-events wiki!
+# # ## ### # ## ### Welcome to the wecook-events wiki!
 
 Feb 5th:
 * yuyang31 1. nothing yet 2. to analyze the user stories 3. nothing yet.
@@ -35,9 +35,9 @@ Feb 26th:
 * yuyang31: 1. Analyzed the rest User stories 2. Disigned User Interface UI 3. nothing
 
 March 5th:
-* huihao: 1.divide part 3 tasks and finish the allocated tasks {\n}
-          2.provide skeleton base code for user classes {\n}
-          3.waiting for a concrete planning of project part 3 {\n}
+* Huihao: 1. Divide the Part 3 tasks and complete the assigned ones  
+          2. Provide skeleton base code for the user classes  
+          3. Wait for a concrete plan for Project Part 3  
 
 * tianxu3: 1.divide part 3 tasks and complete the allocated tasks
            2.Design the lottery methodology for organizer + the applicant replacement mechanism + the image delete
@@ -47,3 +47,8 @@ March 5th:
 1. Divide part 3 tasks and finish the allocated tasks
 2. Design the Administrator Management Feature and the UI navigation logic for Admin
 3. Need completed User and Event classes for querying elements in the database
+
+March 12:  
+* Huihao: 1. Finished part 3  
+          2. Planned for project part 4  
+          3. Sometimes had to wait for pull requests from earlier parts to be merged first  

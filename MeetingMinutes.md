@@ -35,9 +35,9 @@ Feb 26th:
 * yuyang31: 1. Analyzed the rest User stories 2. Disigned User Interface UI 3. nothing
 
 March 5th:
-* huihao: 1.divide part 3 tasks and finish the allocated tasks \n
-          2.provide skeleton base code for user classes \n
-          3.waiting for a concrete planning of project part 3 \n
+* huihao: 1.divide part 3 tasks and finish the allocated tasks {\n}
+          2.provide skeleton base code for user classes {\n}
+          3.waiting for a concrete planning of project part 3 {\n}
 
 * tianxu3: 1.divide part 3 tasks and complete the allocated tasks
            2.Design the lottery methodology for organizer + the applicant replacement mechanism + the image delete

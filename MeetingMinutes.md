@@ -48,6 +48,12 @@ March 5th:
 2. Design the Administrator Management Feature and the UI navigation logic for Admin
 3. Need completed User and Event classes for querying elements in the database
 
+* yuyang31:
+1. Divide part 3 tasks and finish the allocated tasks.
+2. Design the user event feature and the navigation logic for user.
+3. Waiging for a nice data structure design.
+
+
 March 12:  
 * Huihao: 1. Finished part 3  
           2. Planned for project part 4  
@@ -58,3 +64,8 @@ March 12:
 2. Be proceeding with part 4 and setting pre-automation using Github Actions for safer and more efficient dev workflow. 
 
 3. I focused on stabilizing broken organizer flows and cleaning up edit/create event behavior. I fixed flaky Espresso tests by replacing typeText with replaceText (to avoid TextWatcher/input issues), increasing wait times for slow screen transitions and Firestore writes, and consolidating edit-event checks into OrganizerFlowTest; this specifically addressed failures in bottom-nav switching, notification screen reachability, and event creation flow tests. I also improved test robustness by adding explicit timeout assertions and lifecycle-state checks, added safer null-handling in OrganizerCreateEventActivity, fixed back-navigation handling in OrganizerEditEventActivity so cancel/exit behavior is consistent, and updated the Event model with missing poster/QR path getters and setters. On top of that, I added Firebase Storage dependency support and introduced an admin menu resource, which supports the broader admin-related changes merged through that PR.
+
+* yuyang31
+1. Finishing allocated features. Adding javadocs.
+2. Planning for project part 4 
+3. Dealed with pull requests conflicts.

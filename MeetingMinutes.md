@@ -69,3 +69,8 @@ March 12:
 1. Finishing allocated features. Adding javadocs.
 2. Planning for project part 4 
 3. Dealed with pull requests conflicts.
+
+* Liam
+1. Finishing remaining user features and optimize UI.
+2. Preparing part 4
+3. Conflicts with other features and test issues

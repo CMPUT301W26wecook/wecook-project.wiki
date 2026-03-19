@@ -74,3 +74,8 @@ March 12:
 1. Finishing remaining user features and optimize UI.
 2. Preparing part 4
 3. Conflicts with other features and test issues
+
+* jiawang3
+1. Finished administrator browsing & deleting features.
+2. Start working on part 4.
+3. Waiting for other user features to be implemented.

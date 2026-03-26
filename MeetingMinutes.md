@@ -79,3 +79,8 @@ March 12:
 1. Finished administrator browsing & deleting features.
 2. Start working on part 4.
 3. Waiting for other user features to be implemented.
+
+* tianxu3
+1. Complete allocated features, including lottery and replacement draw
+2. Start working on part 4
+3. Solve the conflict on local branch to the main branch

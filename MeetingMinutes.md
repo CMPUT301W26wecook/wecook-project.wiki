@@ -101,6 +101,11 @@ March 19:
 2. Work on lottery notify
 3. No issues yet
 
+* jiawang3
+1. Start working on part 4
+2. Try to finish all Admin features
+3. Nothing yet
+
 March 26
 * Will
 1. Finished issues #97, #98, and #99; reviewed a PR from the member and approved it

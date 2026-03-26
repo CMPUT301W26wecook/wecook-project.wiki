@@ -96,6 +96,11 @@ March 19:
 2. Try solving timezone issues, add input validation according to feedback
 3. Waiting for feedbacks
 
+* tianxu3
+1. Start working on part 4
+2. Work on lottery notify
+3. No issues yet
+
 March 26
 * Will
 1. Finished issues #97, #98, and #99; reviewed a PR from the member and approved it

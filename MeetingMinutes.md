@@ -91,6 +91,10 @@ March 19:
 2. Working on the issues #97, #98, #99
 3. No hurdles at that time
 
+* Huihao
+1. Starting working on part 4
+2. Try solving timezone issues, add input validation according to feedback
+3. Waiting for feedbacks
 
 
 

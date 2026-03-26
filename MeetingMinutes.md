@@ -96,13 +96,6 @@ March 19:
 2. Try solving timezone issues, add input validation according to feedback
 3. Waiting for feedbacks
 
-
-
-
-
-
-
-
 March 26
 * Will
 1. Finished issues #97, #98, and #99; reviewed a PR from the member and approved it

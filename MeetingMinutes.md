@@ -84,3 +84,23 @@ March 12:
 1. Complete allocated features, including lottery and replacement draw
 2. Start working on part 4
 3. Solve the conflict on local branch to the main branch
+
+March 19:
+* Will
+1. Tried to set up an automatic workflow for instrumented tests, but failed; started working on part 4
+2. Working on the issues #97, #98, #99
+3. No hurdles at that time
+
+
+
+
+
+
+
+
+
+March 26
+* Will
+1. Finished issues #97, #98, and #99; reviewed a PR from the member and approved it
+2. Continue wrapping up the remaining issues
+3. No hurdles so far

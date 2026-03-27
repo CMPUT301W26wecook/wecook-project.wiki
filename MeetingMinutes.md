@@ -109,7 +109,7 @@ March 19:
 * Liam
 1. Start working on part 4
 2. Try to finish notification
-3.Nothing
+3. Nothing
 
 March 26
 * Will

@@ -106,6 +106,11 @@ March 19:
 2. Try to finish all Admin features
 3. Nothing yet
 
+*Liam
+1. Start working on part 4
+2. Try to finish notification
+3.Nothing
+
 March 26
 * Will
 1. Finished issues #97, #98, and #99; reviewed a PR from the member and approved it

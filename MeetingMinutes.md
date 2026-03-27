@@ -106,7 +106,7 @@ March 19:
 2. Try to finish all Admin features
 3. Nothing yet
 
-*Liam
+* Liam
 1. Start working on part 4
 2. Try to finish notification
 3.Nothing

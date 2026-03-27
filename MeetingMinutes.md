@@ -111,3 +111,8 @@ March 26
 1. Finished issues #97, #98, and #99; reviewed a PR from the member and approved it
 2. Continue wrapping up the remaining issues
 3. No hurdles so far
+
+* Huihao
+1. Applied some validation check for waitlist registration date and reworked the date format
+2. Plan to work on issue #102, #106
+3. No hurdles so far

@@ -111,6 +111,11 @@ March 19:
 2. Try to finish notification
 3. Nothing
 
+* yuyang31
+1. Planning to assign myself US 01.04.02, 01.01.03, 01.05.06, 01.08.01
+2. Working on fixing previous features based on the feedback.
+3. Nothing
+
 March 26
 * Will
 1. Finished issues #97, #98, and #99; reviewed a PR from the member and approved it
@@ -120,4 +125,9 @@ March 26
 * Huihao
 1. Applied some validation check for waitlist registration date and reworked the date format
 2. Plan to work on issue #102, #106
+3. No hurdles so far
+
+* yuyang31
+1. Applied validation check on the registration period.
+2. Plan to work on the assigned issues
 3. No hurdles so far

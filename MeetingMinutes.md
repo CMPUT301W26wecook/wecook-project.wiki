@@ -142,6 +142,11 @@ March 26
 2. Not check notification bugs
 3. nothing
 
+* tianxu3
+1. Check and change the part for selectedlist
+2. Filter setting part
+3. nothing
+
 April 2
 * Will
 1. Finished issues #23 and enhanced the issue #33

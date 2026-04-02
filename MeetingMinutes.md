@@ -132,6 +132,11 @@ March 26
 2. Plan to work on the assigned issues
 3. No hurdles so far
 
+* jiawang3
+1. All Admin features implemented, except new user stories for Admin.
+2. Implement US 03.09.01 and US 03.10.01.
+3. Nothing
+
 April 2
 * Will
 1. Finished issues #23 and enhanced the issue #33

@@ -131,3 +131,9 @@ March 26
 1. Applied validation check on the registration period.
 2. Plan to work on the assigned issues
 3. No hurdles so far
+
+April 2
+* Will
+1. Finished issues #23 and enhanced the issue #33
+2. Working on issues #92 and #5
+3. No hurdles so far

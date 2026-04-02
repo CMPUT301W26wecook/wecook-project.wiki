@@ -137,6 +137,11 @@ March 26
 2. Implement US 03.09.01 and US 03.10.01.
 3. Nothing
 
+* Liam
+1. Notification Part
+2. Not check notification bugs
+3. nothing
+
 April 2
 * Will
 1. Finished issues #23 and enhanced the issue #33

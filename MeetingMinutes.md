@@ -152,3 +152,8 @@ April 2
 1. Finished issues #23 and enhanced the issue #33
 2. Working on issues #92 and #5
 3. No hurdles so far
+
+* jiawang3
+1. All Admin US implemented.
+2. Fix some interaction and deletion logic for Admin.
+3. Nothing

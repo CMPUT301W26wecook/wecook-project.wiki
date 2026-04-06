@@ -157,3 +157,8 @@ April 2
 1. All Admin US implemented.
 2. Fix some interaction and deletion logic for Admin.
 3. Nothing
+
+* tianxu3
+1. Did some part of Filter for search(tho not executed)
+2. Implement the Notifying to entrant after reselected by lottery draw and the export of final selectlist to csv format
+3. Nothing
